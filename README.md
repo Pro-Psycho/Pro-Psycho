@@ -2,7 +2,7 @@
   <img src="banner.svg" alt="Banner" width="100%">
 </p>
 
-<h1 align="center">YOUR NAME</h1>
+<h1 align="center">Dhobi Utsav</h1>
 <h3 align="center">AI/ML • Data Science • GenAI Automation</h3>
 <p align="center"><b>I build AI that runs in the real world, not just in notebooks.</b></p>
 
@@ -18,7 +18,7 @@
 
 ## About
 
-Final-year B.E. **YOUR BRANCH** student at **YOUR COLLEGE**, CGPA **X.X**. I build machine-learning systems, data products and AI automation. I am looking for an internship in **AI/ML, Data Science or GenAI** (YOUR CITY / Remote).
+Final-year B.E. **Artificial Intelligence and Data Science** student at **Apollo Institute of Engineering and Technology**, CPI **7.87**. I build machine-learning systems, data products and AI automation. I am looking for an internship in **AI/ML, Data Science or GenAI** (YOUR CITY / Remote).
 
 ## Proof, not promises
 
@@ -42,7 +42,7 @@ Final-year B.E. **YOUR BRANCH** student at **YOUR COLLEGE**, CGPA **X.X**. I bui
 ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
 ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
 
-**Also:** Deep Learning, Data Analysis, Data Visualization, Node.js
+**Also:** Deep Learning, Data Analysis, Data Visualization, 
 
 ## Currently
 
