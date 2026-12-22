@@ -49,6 +49,6 @@ Final-year B.E. **Artificial Intelligence and Data Science** student at **Apollo
 
 ## Connect
 
-[![LinkedIn](https://img.shields.io/badge/Connect_on-LinkedIn-0A66C2?style=for-the-badge&labelColor=555555)](https://www.linkedin.com/in/YOUR-LINKEDIN)
+[![LinkedIn](https://img.shields.io/badge/Connect_on-LinkedIn-0A66C2?style=for-the-badge&labelColor=555555)](https://www.linkedin.com/in/utsav-dhobi-055084339/)
 
 <p align="center"><b>Learning • Building • Growing</b></p>
