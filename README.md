@@ -24,9 +24,9 @@ Final-year B.E. **Artificial Intelligence and Data Science** student at **Apollo
 
 | Project | What it is | Stack |
 |:--|:--|:--|
-| [Email Intent Classification](https://github.com/Mahakal2005/Email_intent_classification) | Classifies emails by intent | Python |
-| [Global Oncology Intelligence Dashboard](https://github.com/Mahakal2005/Global_Oncology_Intelligence_Dashboard) | Dashboard on global cancer data | Data Analysis |
-| [Sovereign AI Workbench](https://github.com/Mahakal2005/sovreign_ai_workbanch) | Team project (fork); add your own contribution | HTML |
+| [Email Intent Classification](https://github.com/Pro-Psycho/Email_intent_classification) | Classifies emails by intent | Python |
+| [Global Oncology Intelligence Dashboard](https://github.com/Pro-Psycho/Global_Oncology_Intelligence_Dashboard) | Dashboard on global cancer data | Data Analysis |
+| [Sovereign AI Workbench](https://github.com/Pro-Psycho/sovreign_ai_workbanch) | Team project (fork); add your own contribution | HTML |
 
 - **Your award**, event name and year
 - Your publication or certificate
