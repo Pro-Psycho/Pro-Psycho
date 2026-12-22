@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="banner.svg" alt="Banner" width="100%">
+  <img src="banner.png" alt="Banner" width="100%">
 </p>
 
 <h1 align="center">Dhobi Utsav</h1>
@@ -39,8 +39,6 @@ Final-year B.E. **Artificial Intelligence and Data Science** student at **Apollo
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 ![LLM APIs](https://img.shields.io/badge/LLM_APIs-6D3BEB?style=flat-square)
-![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
 
 **Also:** Deep Learning, Data Analysis, Data Visualization, 
 
