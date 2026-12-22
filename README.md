@@ -7,8 +7,8 @@
 <p align="center"><b>I build AI that runs in the real world, not just in notebooks.</b></p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-YOUR--NAME-0A66C2?style=for-the-badge&labelColor=555555" alt="LinkedIn"></a>
-  <img src="https://img.shields.io/badge/YOUR__CITY-India-6D3BEB?style=for-the-badge&labelColor=555555" alt="Location">
+  <a href="https://www.linkedin.com/in/utsav-dhobi-055084339/"><img src="https://img.shields.io/badge/LinkedIn-Utsav Dhobi-0A66C2?style=for-the-badge&labelColor=555555" alt="LinkedIn"></a>
+  <img src="https://img.shields.io/badge/ahmedabad-India-6D3BEB?style=for-the-badge&labelColor=555555" alt="Location">
   <img src="https://img.shields.io/badge/Open_to-Internships-00A86B?style=for-the-badge&labelColor=555555" alt="Open to internships">
 </p>
 
