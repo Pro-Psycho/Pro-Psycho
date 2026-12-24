@@ -4,7 +4,7 @@
 
 <h1 align="center">Dhobi Utsav</h1>
 <h3 align="center">AI/ML • Data Science • GenAI Automation</h3>
-<p align="center"><b>I build AI that runs in the real world, not just in notebooks.</b></p>
+<p align="center"><b>Where others see noise, I build intelligence.</b></p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/utsav-dhobi-055084339/"><img src="https://img.shields.io/badge/LinkedIn-Utsav Dhobi-0A66C2?style=for-the-badge&labelColor=555555" alt="LinkedIn"></a>
